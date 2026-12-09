@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ember &amp; Olive</title><link rel="stylesheet" href="style.css">
+</head><body><div class="w">
+<nav><strong>Ember &amp; Olive</strong><span><a href="#menu">Menu</a><a href="#book">Reserve</a></span></nav>
+<header class="hero"><h1>Fire, olive oil, and good company.</h1>
+<p>Wood-fired Mediterranean plates. Open Tuesday to Sunday from 5 pm.</p>
+<a class="btn" href="#book">Book a table</a></header>
+<section id="menu"><h2>Menu</h2><div class="tabs" id="tabs"></div><div id="items"></div></section>
+<section id="book"><h2>Reserve a table</h2>
+<div id="status" class="status" hidden></div>
+<form id="form"><div class="g">
+<div><label for="name">Name</label><input id="name" required maxlength="60"></div>
+<div><label for="email">Email</label><input id="email" type="email" required></div>
+<div><label for="phone">Phone (optional, for SMS)</label><input id="phone" type="tel" placeholder="+15550102030"></div>
+<div><label for="size">Party size</label><select id="size"></select></div>
+<div><label for="date">Date</label><input id="date" type="date" required></div>
+<div><label for="time">Time</label><select id="time"></select></div>
+<div class="full"><label for="note">Notes</label><input id="note" maxlength="200" placeholder="Allergies, occasion"></div>
+</div><button class="btn" id="go" style="margin-top:14px">Request reservation</button>
+<div class="msg" id="msg" role="status"></div></form></section>
+<footer>12 Harbor Lane · (555) 010-2030</footer></div>
+<script src="app.js"></script></body></html>
